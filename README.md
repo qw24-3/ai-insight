@@ -18,6 +18,26 @@ AI Insight 是一个面向企业运营人员的智能数据分析助手。本仓
 
 本阶段不包含登录和在线店铺 API 对接；上传的 PDF 需要本身包含可提取文字，扫描图片 PDF 暂不做 OCR。
 
+## 界面预览
+
+### 数据看板
+
+![AI Insight 数据看板](docs/images/dashboard.png)
+
+展示商品总数、销售额、订单数、库存和近 30 天销售趋势，数据由本地 SQLite 聚合得到。
+
+### 商品管理
+
+![AI Insight 商品管理](docs/images/products.png)
+
+支持按商品名称或 SKU 搜索、分类筛选，并可进入单个商品的销售和评论详情。
+
+### AI 评论分析
+
+![AI Insight AI 评论分析](docs/images/review-analysis.png)
+
+DeepSeek 基于真实评论输出结构化的好评点、差评点、高频问题和可执行改进建议。
+
 ## 技术架构
 
 - 前端：React、TypeScript、Vite、React Router、Recharts
