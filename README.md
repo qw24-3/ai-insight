@@ -38,6 +38,24 @@ AI Insight 是一个面向企业运营人员的智能数据分析助手。本仓
 
 DeepSeek 基于真实评论输出结构化的好评点、差评点、高频问题和可执行改进建议。
 
+### 企业知识库
+
+![AI Insight 企业知识库](docs/images/knowledge-base.png)
+
+支持上传 PDF、Word、TXT、Markdown 办公文件；系统先检索相关片段，再让模型基于来源内容回答问题。
+
+### AI 数据助手
+
+![AI Insight AI 数据助手](docs/images/data-assistant.png)
+
+用户可以用自然语言查询商品、销量、趋势、评论和库存；模型通过受限工具读取 SQLite 中的真实业务数据。
+
+### Excel / CSV 数据导入
+
+![AI Insight Excel CSV 数据导入](docs/images/data-import.png)
+
+兼容淘宝店铺常见的商品、订单、评价导出字段；导入前提供自动识别、字段映射和数据预览。
+
 ## 技术架构
 
 - 前端：React、TypeScript、Vite、React Router、Recharts
